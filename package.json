@@ -1,7 +1,7 @@
 {
   "name": "korean-geo-measure",
-  "version": "1.0.1",
-  "description": "좌표 간 거리·면적을 재고 GeoJSON을 분석하며 행정구역 경계와 면적을 구하는 Node.js 라이브러리 | Measure distances and areas, analyze GeoJSON and get administrative boundary areas.",
+  "version": "1.0.2",
+  "description": "좌표 간 거리·면적을 재고 GeoJSON을 분석하며 행정구역 경계와 면적을 구하는 Node.js 라이브러리 | Measure distances and areas, analyze GeoJSON and get administrative boundary areas. | measureGeometry(), analyzeGeoJson(), getDistrictBoundary() | APICK REST API client",
   "keywords": [
     "korean",
     "korea",
